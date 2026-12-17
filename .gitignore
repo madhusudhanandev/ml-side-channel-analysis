@@ -1,0 +1,20 @@
+# Dataset and large artefacts: never commit (see README for download instructions)
+/data
+*.h5
+*.zip
+*.keras
+results/*
+!results/.gitkeep
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local configuration and OS files
+.env
+.DS_Store
+.vscode/
+.idea/

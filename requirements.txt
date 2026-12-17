@@ -1,0 +1,7 @@
+# Versions used for the recorded runs (Python 3.12, macOS, CPU only).
+tensorflow==2.21.0
+keras==3.15.1
+h5py==3.14.0
+numpy==2.5.3
+scikit-learn==1.9.1
+matplotlib==3.11.2
